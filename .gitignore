@@ -1,0 +1,15 @@
+# Environment & Cache
+_pycache_/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Models and Data (usually too large for git)
+*.pkl
+*.h5
+data/raw/*
+data/processed/*
+
+# IDE settings
+.vscode/
+.idea/

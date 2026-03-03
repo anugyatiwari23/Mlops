@@ -1,0 +1,14 @@
+artifact_uri: file:///home/anugya/azuredev-1277/azuremlops/mlruns/0/0a2e1246ea9d4878b4a48482e2e09a15/artifacts
+end_time: 1772531667801
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0a2e1246ea9d4878b4a48482e2e09a15
+run_name: spiffy-bird-397
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772531665222
+status: 3
+tags: []
+user_id: anugya

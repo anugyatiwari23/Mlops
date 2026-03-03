@@ -1,0 +1,10 @@
+artifact_location: file:///home/anugya/azuredev-1277/azuremlops/mlruns/0/models/m-a9e18335a675439bb2ba573ef78d245f/artifacts
+creation_timestamp: 1772531545909
+experiment_id: '0'
+last_updated_timestamp: 1772531548148
+model_id: m-a9e18335a675439bb2ba573ef78d245f
+model_type: null
+name: model
+source_run_id: 078247238768450a8e1db261b7630d6f
+status: 2
+status_message: null

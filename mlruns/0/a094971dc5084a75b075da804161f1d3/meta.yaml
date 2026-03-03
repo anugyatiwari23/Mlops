@@ -1,0 +1,14 @@
+artifact_uri: file:///home/anugya/azuredev-1277/azuremlops/mlruns/0/a094971dc5084a75b075da804161f1d3/artifacts
+end_time: 1772531651801
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a094971dc5084a75b075da804161f1d3
+run_name: enchanting-grub-55
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772531649471
+status: 3
+tags: []
+user_id: anugya

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/anugya/azuredev-1277/azuremlops/mlruns/0/615689b7bc4847fbaa7e8a388e437187/artifacts
+end_time: 1772531524860
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 615689b7bc4847fbaa7e8a388e437187
+run_name: indecisive-ape-6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772531522275
+status: 3
+tags: []
+user_id: anugya

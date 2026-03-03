@@ -1,0 +1,22 @@
+artifact_path: file:///home/anugya/azuredev-1277/azuremlops/mlruns/0/models/m-760c6413640444658864bf58ba55ee83/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.23
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.1.4
+model_id: m-760c6413640444658864bf58ba55ee83
+model_size_bytes: 173178
+model_uuid: m-760c6413640444658864bf58ba55ee83
+prompts: null
+run_id: 0a2e1246ea9d4878b4a48482e2e09a15
+utc_time_created: '2026-03-03 09:54:25.467535'
